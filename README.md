@@ -5,5 +5,6 @@ This repository contains **API documentation samples** created for learning purp
 ## Topics
 - API basics
 - GET requests
+- POST requests
 - JSON responses
 
